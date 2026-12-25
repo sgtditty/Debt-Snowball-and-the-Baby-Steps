@@ -84,7 +84,7 @@ Simulate month by month:
 
 Report: months to debt-free, the estimated date, total interest paid, the payoff month for each debt, and **this month's instruction list** ("Send $X to Visa, minimum $Y to Truck loan"). Treat a plan that can't pay off within 100 years, or a payment lower than the minimums, as an error with a clear message.
 
-A tested reference implementation is in `snowball.py` (Decimal math, stdlib only). The coder may import or port it exactly, and QA uses it as an independent check. Run `python3 snowball.py --test` to confirm it passes.
+A tested reference implementation is in `scripts/snowball.py` (Decimal math, stdlib only). The coder may import or port it exactly, and QA uses it as an independent check. Its built-in self-test (the `--test` option) must pass before the script is relied on.
 
 ## Money precision
 
