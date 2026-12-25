@@ -70,7 +70,7 @@ Some debts have variable rates (many credit cards, HELOCs, some student and pers
 - Let the owner overwrite the estimate with the true APR from the statement. An entered APR wins over an estimate, and it should show which one is in use.
 - Remind the owner that an estimate can be off by a little because of the balance used, daily compounding, fees, or promotional rates. Interest that includes fees, or a promo balance on a different rate, can make the estimate look wrong.
 
-`apr_trend()` and the `variable_apr_shift` option in `scripts/snowball.py` implement this and are tested.
+`apr_trend()` and the `variable_apr_shift` option in `snowball.py` implement this and are tested.
 
 ## Estimating the debt-free date
 
@@ -84,7 +84,7 @@ Simulate month by month:
 
 Report: months to debt-free, the estimated date, total interest paid, the payoff month for each debt, and **this month's instruction list** ("Send $X to Visa, minimum $Y to Truck loan"). Treat a plan that can't pay off within 100 years, or a payment lower than the minimums, as an error with a clear message.
 
-A tested reference implementation is in `scripts/snowball.py` (Decimal math, stdlib only). The coder may import or port it exactly, and QA uses it as an independent check. Its built-in self-test (the `--test` option) must pass before the script is relied on.
+A tested reference implementation is in `snowball.py` (Decimal math, stdlib only). The coder may import or port it exactly, and QA uses it as an independent check. Its built-in self-test (the `--test` option) must pass before the script is relied on.
 
 ## Money precision
 
